@@ -1,0 +1,16 @@
+{
+  "name": "cdn-manager-functions",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "func start"
+  },
+  "engines": {
+    "node": ">=18 <21"
+  },
+  "dependencies": {
+    "@azure/cosmos": "^4.9.0",
+    "@azure/storage-blob": "^12.29.1",
+    "dotenv": "^17.2.3",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
